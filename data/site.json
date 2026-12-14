@@ -1,12 +1,12 @@
 {
   "links": [
     {
-      "label": "Link 1",
-      "url": "#"
+      "label": "Google",
+      "url": "https://google.com"
     },
     {
-      "label": "Link 2",
-      "url": "#"
+      "label": "Uji Jahat",
+      "url": "https://example.com"
     },
     {
       "label": "Link 3",
